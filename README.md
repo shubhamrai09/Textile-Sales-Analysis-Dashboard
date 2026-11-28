@@ -32,7 +32,9 @@
 
 A yarn and textile trading business sells hundreds of items to hundreds of repeat customers across many cities. The sales data exists, but it sits in invoice registers, and the questions the owner and sales team actually ask (*are we growing, why does business drop after October, who bought this yarn last year and stopped, who should we call in Surat this week*) can't be answered without hours of filtering.
 
-This dashboard turns multi-year sales records (item, brand, customer, city and quantity in kg, month by month) into an interactive, single-file web application. Any item, brand or customer can be found, compared across years and exported as a PDF report, a CSV contact list or a sheet of printed address labels in seconds, with no setup beyond opening a file in a browser.
+Before this dashboard, every sales report (yearly totals, month comparisons, customer lists, call lists, address labels) was **built from scratch in Excel, again and again**, each time someone asked. This dashboard replaces that repeated manual work: the report is built once, and every future question is answered in a few clicks.
+
+It turns multi-year sales records (item, brand, customer, city and quantity in kg, month by month) into an interactive, single-file web application. Any item, brand or customer can be found, compared across years and exported as a PDF report, a CSV contact list or a sheet of printed address labels in seconds, with no setup beyond opening a file in a browser.
 
 ---
 
@@ -83,12 +85,16 @@ This dashboard turns multi-year sales records (item, brand, customer, city and q
 
 Billing and accounting software records every sale but answers almost no sales questions. To find *which customers bought this yarn last year but not this year*, *whether this November is weaker than the last five Novembers*, or *the phone numbers of every buyer in one city*, someone has to export registers, filter them by hand and rebuild the same pivot tables every time.
 
+**The same report gets rebuilt from scratch every time.** A monthly sales review, a customer's purchase history, a city-wise call list or a set of address labels: each one means exporting the register again, cleaning it again, building the pivot again and formatting it again. The work is repetitive, slow and error-prone, and it eats hours that the sales team should spend selling.
+
 That doesn't scale. It also hides the insights that matter most: the seasonal dip after October, customers who have quietly stopped buying, and products whose customer base is shrinking. Day-to-day tasks like building a call list or writing 200 address labels for samples take hours of manual work.
 
 ---
 
 ## 🎯 Project Objectives
 
+- **Stop rebuilding reports from scratch**: build once, reuse for every question
+- **Cut the time and manual effort** behind every sales report, list and label
 - Make **sales growth and seasonality** visible at a glance, for every year
 - Make **"who bought this product"** an instant lookup, not an Excel exercise
 - Give sales reps a **one-page customer history** to carry into every meeting
@@ -129,6 +135,8 @@ That doesn't scale. It also hides the insights that matter most: the seasonal di
 
 ## 📈 Business Impact
 
+- **No more making the same report from scratch:** yearly, monthly, customer-wise and item-wise reports are ready in clicks, instead of being re-exported, re-filtered and re-formatted in Excel every time.
+- **Less time, less manual effort:** work that took hours of copying, filtering and formatting (reports, call lists, address labels) now takes minutes, with fewer copy-paste errors.
 - **Faster sales review:** year-on-year and month-on-month performance is visible instantly instead of being rebuilt in Excel every month.
 - **Seasonality made measurable:** the post-October slowdown is quantified every year, helping plan stock, production and collection cycles.
 - **Customer retention signals:** customers who bought a product in earlier years but not this year are easy to spot and follow up.
