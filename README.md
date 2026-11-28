@@ -40,7 +40,11 @@ It turns multi-year sales records (item, brand, customer, city and quantity in k
 
 ## 🖼️ Project Demo
 
-<!-- Drag & drop the demo video here in GitHub's web editor -->
+![Textile Sales Analysis Dashboard demo](media/demo.gif)
+
+▶️ **[Watch the full demo video (MP4)](media/demo.mp4)**
+
+> *The walkthrough covers By Year, By Month, item search, By Customer, Customer Items by Year, Mobile Numbers and Stickers. Customer names, mobile numbers and addresses are pixelated for privacy.*
 
 ---
 
